@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WiFi Access</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page">
+    <main class="content">
+      <section class="card" id="login-card" aria-live="polite">
+        <div class="logo">
+          <img src="https://res.cloudinary.com/dchz43voa/image/upload/v1769779673/logo_kkpbc1.png" alt="Logo WiFi">
+        </div>
+        <h1>WiFi Access</h1>
+        <form id="login-form" novalidate>
+          <label class="field">
+            <span>Username</span>
+            <input id="username" name="username" type="text" autocomplete="username" placeholder="Masukkan username" required>
+          </label>
+          <label class="field">
+            <span>Password / Nomor HP</span>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="08xxxxxxxxxx" required>
+          </label>
+          <button type="submit" class="btn primary">Send</button>
+          <p class="helper">Masukkan nomor HP aktif</p>
+          <p class="form-error" id="form-error" role="alert"></p>
+        </form>
+      </section>
+
+      <section class="card is-hidden" id="video-card" aria-live="polite">
+        <div class="video-frame">
+          <video id="ads-video" autoplay playsinline loop preload="auto" poster="assets/ads-fallback.jpg" controlslist="nodownload noplaybackrate noremoteplayback" disablepictureinpicture>
+            <source src="https://res.cloudinary.com/dchz43voa/video/upload/v1769781754/HONDA_VARIO_125_60s_Vertical_251126_1_1_gjrdn7.mp4" type="video/mp4">
+          </video>
+          <button class="play-overlay is-hidden" id="play-overlay" type="button">Tap untuk memulai</button>
+        </div>
+        <p class="countdown" id="countdown-text">Internet aktif dalam 30 detik</p>
+      </section>
+
+      <section class="card is-hidden" id="result-card" aria-live="polite">
+        <h2 id="result-title">Internet Aktif</h2>
+        <p id="result-message">Silakan mulai browsing</p>
+        <button id="retry-btn" class="btn secondary is-hidden" type="button">Coba Lagi</button>
+      </section>
+    </main>
+    <footer class="footer">Powered by Honda Babel © 2026</footer>
+  </div>
+  <script src="app.js" defer></script>
+</body>
+</html>
